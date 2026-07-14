@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BillyBill privacy policy.">
+  <title>BillyBill Privacy Policy</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page prose">
+    <p class="eyebrow">BillyBill</p>
+    <h1>Privacy Policy</h1>
+    <p>Last updated: July 14, 2026</p>
+
+    <h2>Summary</h2>
+    <p>BillyBill is a local-first bill-splitting app. It processes and stores your app information on your device. BillyBill does not require an account and does not contain advertising, analytics, tracking, or third-party SDKs.</p>
+
+    <h2>Information Handled By The App</h2>
+    <p>BillyBill can handle receipt images, recognized receipt text, merchant or bill titles, participant names, bill amounts, payment allocations, trip details, dates, notes, and currency codes that you enter or review.</p>
+
+    <h2>Processing And Collection</h2>
+    <ul>
+      <li>Receipt text recognition runs on the device using Apple Vision.</li>
+      <li>On iOS 18 or later, receipt translation runs on the device using Apple's Translation framework only when you choose <strong>Translate receipt text</strong>. iOS may download the required language models. BillyBill does not save the translation or use it to change receipt text, line items, totals, or allocations.</li>
+      <li>BillyBill does not send your app data to a server operated by BillyBill or its developer.</li>
+      <li>Under Apple's App Privacy definition, BillyBill does not collect data because app data is not transmitted off the device to the developer or a third party.</li>
+    </ul>
+
+    <h2>Camera And Receipt Images</h2>
+    <p>Camera access is used only when you choose to scan a receipt. Scanned page images are processed for text recognition and stored with the bill in BillyBill's private app container so that you can compare the print with the recognized details later. You can remove one saved receipt picture or all saved pictures from a bill at any time. Recognized text can also be stored with a bill so that you can review or reparse it.</p>
+
+    <h2>Storage, Retention, And Deletion</h2>
+    <p>Bills, trips, and saved receipt pictures are stored in BillyBill's private app container on your device. The current and previous valid snapshots are retained locally for recovery. Removing a picture or deleting a record removes it from the current snapshot; it can remain temporarily in the previous local recovery snapshot until another successful save or until the app is deleted. Deleting BillyBill removes its local app container according to iOS behavior.</p>
+
+    <h2>Clipboard And Sharing</h2>
+    <p>BillyBill reads clipboard text only when you tap a paste action. BillyBill writes text to the clipboard only when you tap a copy action. When you choose Share, the information is sent to the app or service you select and is then governed by that service's privacy practices.</p>
+
+    <h2>Backup Export And Restore</h2>
+    <p>When you choose <strong>Export backup</strong>, BillyBill creates a JSON file containing your complete saved bills and trips. This can include saved receipt pictures, participant names, amounts, dates, merchant or bill titles, allocations, notes, and saved raw OCR text. The backup is sent only to the app, service, or storage location you select. Keep exported backups private because they are readable files outside BillyBill's protected app container.</p>
+    <p>When you choose <strong>Restore from backup</strong>, BillyBill reads the file you select and, after confirmation, replaces the current local data with the validated backup contents. BillyBill does not send imported or exported backups to a developer-operated server.</p>
+
+    <h2>Security</h2>
+    <p>BillyBill uses the iOS app sandbox and protected, atomic local files. No method of storage is risk-free, so keep your device and operating system protected and up to date.</p>
+
+    <h2>Children</h2>
+    <p>BillyBill is not designed to collect personal information from children and does not provide accounts, messaging, advertising, or user-generated public content.</p>
+
+    <h2>Changes</h2>
+    <p>This policy will be updated when BillyBill's data handling changes. The date above identifies the current version.</p>
+
+    <h2>Contact</h2>
+    <p>For privacy questions or help, use the <a href="support.html">BillyBill support page</a>. Do not include receipt images, participant names, exported backups, or other private bill details in a public support request.</p>
+  </main>
+</body>
+</html>
