@@ -1,6 +1,6 @@
 # BillyBill public documents
 
-Public App Store support, privacy, and terms pages for BillyBill.
+Public App Store and Google Play support, privacy, and terms pages for BillyBill.
 
 - Website: <https://drgprfct.github.io/BillyBill/>
 - Privacy: <https://drgprfct.github.io/BillyBill/privacy.html>

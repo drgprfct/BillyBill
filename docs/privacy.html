@@ -11,27 +11,30 @@
   <main class="page prose">
     <p class="eyebrow">BillyBill</p>
     <h1>Privacy Policy</h1>
-    <p>Last updated: July 14, 2026</p>
+    <p>Last updated: July 19, 2026</p>
 
     <h2>Summary</h2>
-    <p>BillyBill is a local-first bill-splitting app. It processes and stores your app information on your device. BillyBill does not require an account and does not contain advertising, analytics, tracking, or third-party SDKs.</p>
+    <p>BillyBill is a local-first bill-splitting app for iOS and Android. Receipt images, recognized receipt text, bills, participant names, amounts, and trips are processed and stored on your device. BillyBill does not require an account and does not contain advertising, developer-operated analytics, tracking, cloud sync, or developer-operated server collection.</p>
 
     <h2>Information Handled By The App</h2>
     <p>BillyBill can handle receipt images, recognized receipt text, merchant or bill titles, participant names, bill amounts, payment allocations, trip details, dates, notes, and currency codes that you enter or review.</p>
 
-    <h2>Processing And Collection</h2>
+    <h2>Processing, SDKs, And Diagnostics</h2>
     <ul>
-      <li>Receipt text recognition runs on the device using Apple Vision.</li>
+      <li>On iOS, receipt text recognition runs on the device using Apple Vision.</li>
       <li>On iOS 18 or later, receipt translation runs on the device using Apple's Translation framework only when you choose <strong>Translate receipt text</strong>. iOS may download the required language models. BillyBill does not save the translation or use it to change receipt text, line items, totals, or allocations.</li>
-      <li>BillyBill does not send your app data to a server operated by BillyBill or its developer.</li>
+      <li>On Android, receipt text recognition runs on the device using the bundled Google ML Kit text-recognition SDK. Document scanning is provided by Google ML Kit through Google Play services. The scanner flow operates on-device, and Google Play services may download its scanner UI, models, and other resources before first use.</li>
+      <li>Google's <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit Android data-disclosure guidance</a> states that ML Kit SDKs may collect limited device information, application information, performance data, and installation identifiers for diagnostics and usage analytics. Google states that this diagnostic data is encrypted in transit and is not transferred to third parties.</li>
+      <li>BillyBill does not operate its own analytics or tracking service and does not receive Google ML Kit diagnostic data.</li>
+      <li>BillyBill does not send receipt images, recognized receipt text, bills, participant names, amounts, trips, or backups to a server operated by BillyBill or its developer.</li>
       <li>Under Apple's App Privacy definition, BillyBill does not collect data because app data is not transmitted off the device to the developer or a third party.</li>
     </ul>
 
     <h2>Camera And Receipt Images</h2>
-    <p>Camera access is used only when you choose to scan a receipt. Scanned page images are processed for text recognition and stored with the bill in BillyBill's private app container so that you can compare the print with the recognized details later. You can remove one saved receipt picture or all saved pictures from a bill at any time. Recognized text can also be stored with a bill so that you can review or reparse it.</p>
+    <p>Receipt scanning starts only when you choose it. On iOS, BillyBill requests camera access for receipt scanning. On Android, the Google Play services document scanner uses its own camera permission and returns only the pages you choose to BillyBill. Scanned page images are processed for text recognition and stored with the bill in BillyBill's private app container so that you can compare the print with the recognized details later. You can remove one saved receipt picture or all saved pictures from a bill at any time. Recognized text can also be stored with a bill so that you can review or reparse it.</p>
 
     <h2>Storage, Retention, And Deletion</h2>
-    <p>Bills, trips, and saved receipt pictures are stored in BillyBill's private app container on your device. The current and previous valid snapshots are retained locally for recovery. Removing a picture or deleting a record removes it from the current snapshot; it can remain temporarily in the previous local recovery snapshot until another successful save or until the app is deleted. Deleting BillyBill removes its local app container according to iOS behavior.</p>
+    <p>Bills, trips, and saved receipt pictures are stored in BillyBill's private app container on your device. The current and previous valid snapshots are retained locally for recovery. Removing a picture or deleting a record removes it from the current snapshot; it can remain temporarily in the previous local recovery snapshot until another successful save or until the app is deleted. Deleting BillyBill removes its local app container according to the operating system's app-deletion behavior.</p>
 
     <h2>Clipboard And Sharing</h2>
     <p>BillyBill reads clipboard text only when you tap a paste action. BillyBill writes text to the clipboard only when you tap a copy action. When you choose Share, the information is sent to the app or service you select and is then governed by that service's privacy practices.</p>
@@ -41,7 +44,7 @@
     <p>When you choose <strong>Restore from backup</strong>, BillyBill reads the file you select and, after confirmation, replaces the current local data with the validated backup contents. BillyBill does not send imported or exported backups to a developer-operated server.</p>
 
     <h2>Security</h2>
-    <p>BillyBill uses the iOS app sandbox and protected, atomic local files. No method of storage is risk-free, so keep your device and operating system protected and up to date.</p>
+    <p>BillyBill uses the iOS or Android app sandbox and private local files. Android backup and device-transfer extraction are disabled for BillyBill's app data. No method of storage is risk-free, so keep your device and operating system protected and up to date.</p>
 
     <h2>Children</h2>
     <p>BillyBill is not designed to collect personal information from children and does not provide accounts, messaging, advertising, or user-generated public content.</p>
